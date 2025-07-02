@@ -60,7 +60,7 @@ Sauvan Ydin (Wand Stone) | Add a lot of spells good for wand building (endgame) 
 Sädekivi (Beam Stone) | Add beam/laser spells, add always cast Plasma Beam Enhancer, improve recharge time and cast delay.
 Kuulokivi (Music Stone) | Add either all ocarina or kantele notes to the wand (make sure to have enough room).
 Tannerkivi (Stone Stone) | Add earth/stone related spells, increase capacity.
-Tannerkivi (Poop Stone) | Add air spells, remove shuffle, improve cast delay, recharge time and capacity.
+Kakkakikkare (Poop Stone) | Add air spells, remove shuffle, improve cast delay, recharge time and capacity.
 Any egg | Adds 4 - 6 egg spells.
 Kuu (Moon) | Add gravity related spells.
 Auringonsiemen (Sunseed) | Add fire/explosion spells, increase max mana by 150 to 300, mana charge speed by 40 to 60, capacity by 3 to 5.
